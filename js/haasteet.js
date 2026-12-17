@@ -29,14 +29,14 @@ const challenges = [
     points: 45,
     title: "AAMUJOOGA",
     description: "Aamu joogat ja venyttelyt kaikille Subathonin aamuille.",
-    status: "scheduled"
+    status: "completed"
   },
   {
     number: "060",
     points: 60,
     title: "BURNI-TÄDIN ILTASADUT",
     description: "Burni kuvittaa iltasadut koko Subathonin ajan.",
-    status: "scheduled"
+    status: "completed"
   },
   {
     number: "075",
@@ -127,7 +127,7 @@ const challenges = [
     points: 640,
     title: "PELKOA KERTOIMELLA",
     description: "Säikäyttääkö peli vai Väiski juontiksen?",
-    status: "scheduled"
+    status: "completed"
   },
   {
     number: "720",
